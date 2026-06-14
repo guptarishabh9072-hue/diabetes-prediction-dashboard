@@ -1,0 +1,45 @@
+{
+  "best_model": "Random Forest",
+  "training_accuracy_on_test_split": 0.7792,
+  "all_models": [
+    {
+      "Model": "Random Forest",
+      "Accuracy": 0.7792207792207793
+    },
+    {
+      "Model": "SVM",
+      "Accuracy": 0.7402597402597403
+    },
+    {
+      "Model": "Logistic Regression",
+      "Accuracy": 0.7077922077922078
+    }
+  ],
+  "train_samples": 614,
+  "test_samples": 154,
+  "features": [
+    "Pregnancies",
+    "Glucose",
+    "BloodPressure",
+    "SkinThickness",
+    "Insulin",
+    "BMI",
+    "DiabetesPedigreeFunction",
+    "Age"
+  ],
+  "uses_scaling": false,
+  "evaluation": {
+    "accuracy": 0.7792,
+    "roc_auc": 0.8192,
+    "confusion_matrix": [
+      [
+        88,
+        12
+      ],
+      [
+        22,
+        32
+      ]
+    ]
+  }
+}
